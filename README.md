@@ -4,7 +4,7 @@
 
 A comparative study of five Pakistani listed banks: Bank Alfalah (BAFL), Habib Bank (HBL), MCB Bank (MCB), Meezan Bank (MEBL) and United Bank (UBL). This portfolio project uses standalone annual financial disclosures to examine profitability, operating efficiency, growth, lending, asset quality and capital strength.
 
-**[Interactive dashboard](docs/index.html)** · **[Executive report](reports/executive_report.pdf)** · **[Data dictionary](data_dictionary.md)**
+**[Live Interactive Dashboard](https://ziaanalytics.github.io/pakistan-banking-sector-analysis/)** · **[Executive report](reports/executive_report.pdf)** · **[Data dictionary](data_dictionary.md)**
 
 The dashboard is self-contained and runs offline. For a public GitHub Pages deployment, use the main branch and `/docs` folder in repository Settings → Pages. Open the resulting Pages URL after GitHub builds it.
 
