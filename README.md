@@ -61,13 +61,25 @@ python src/validate_export.py
 
 ## Reproducibility
 
-The repository includes six analytical notebooks,
-processed financial datasets, source observation logs,
-and financial validation documentation.
+The repository includes six original analytical notebooks
+and an additional public reproducibility notebook.
+
+[Run the reproducible analysis in Google Colab](https://colab.research.google.com/github/ziaanalytics/pakistan-banking-sector-analysis/blob/main/notebooks/07_reproducible_bank_analysis.ipynb)
+
+The public notebook requires no personal Google Drive
+access and reconstructs:
+
+- 665 core financial source observations
+- 210 accounting validation checks
+- Financial profitability and credit risk ratios
+- The integrated 30-record, 63-column dataset
+- Composite performance scores
+- All four weighting sensitivity scenarios
 
 The original annual report PDFs are not redistributed.
-Notebook 01 reconstructs the extracted financial data
-from the preserved source log.
+The notebook validates reviewed extraction records and
+reproduces analytical results rather than independently
+auditing the original financial statements.
 
 ## Limitations
 
