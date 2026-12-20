@@ -59,9 +59,15 @@ python -m pip install -r requirements.txt
 python src/validate_export.py
 ```
 
-## Before public release
+## Reproducibility
 
-Add your original Colab notebooks and full source logs from Google Drive. The current package does not contain those files, the original PDFs or the 2019 raw baseline rows. See `SOURCE_NOTES.md` for the exact checkpoint paths to copy. Do not commit API tokens, private Drive links or copyrighted raw PDF copies without checking permissions.
+The repository includes six analytical notebooks,
+processed financial datasets, source observation logs,
+and financial validation documentation.
+
+The original annual report PDFs are not redistributed.
+Notebook 01 reconstructs the extracted financial data
+from the preserved source log.
 
 ## Limitations
 
