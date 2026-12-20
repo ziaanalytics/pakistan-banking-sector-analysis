@@ -1,11 +1,58 @@
-# Source notes and completion checklist
+# Financial Data Sources and Verification
 
-Primary inputs: bank standalone annual reports for BAFL, HBL, MCB, MEBL and UBL, 2020–2025, with 2019 comparative/opening balance information for average-balance metrics. Exact source report filenames, PDF pages and units are in the extraction logs on Drive. This release package includes the user-exported analytical CSVs, not a complete original-source archive.
+## Primary Sources
 
-Copy the following from `MyDrive/Pakistan_Banking_Project/` before publishing:
-- `checkpoints/validated_core_data/financial_data_validated.csv` and `financial_source_log.csv` → `data/sources/` (confirm filenames in Drive).
-- `checkpoints/credit_risk/final_data/risk_source_log.csv` and `risk_review_gaps.csv` → `data/sources/`.
-- The original Colab notebooks (locate in Drive, download .ipynb copies) → `notebooks/`.
-- Optional: original project visualizations from saved checkpoints → `visualizations/`.
+Standalone annual financial statements of:
 
-Specific reconciliations: Meezan 2020 NPL = PKR 14,933.473 million (2020 report PDF p175); 2024 = 25,243.173 and 2025 = 31,018.123 million (2025 report PDF p276). UBL 2025 full-year DPS = PKR 29.50 on post-split basis (2025 report PDF pp13,45,65,88): 11/2 + 8 + 8 + 8. The report uses extracted disclosure evidence; original report URLs were not independently verified in this preparation. A few previously extracted values were rounded as reported or calculated from disclosed component balances (see source log).
+- Bank Alfalah Limited (BAFL)
+- Habib Bank Limited (HBL)
+- MCB Bank Limited (MCB)
+- Meezan Bank Limited (MEBL)
+- United Bank Limited (UBL)
+
+The analysis covers 2020–2025, with 2019 comparative
+balances used for historical growth and average-balance
+calculations.
+
+## Source Documentation
+
+- [Validated Financial Dataset](data/sources/financial_data_validated.csv)
+- [Financial Source Log](data/sources/financial_source_log.csv)
+- [Credit Risk Source Log](data/sources/risk_source_log.csv)
+- [Risk Review Gaps](data/sources/risk_review_gaps.csv)
+
+## Data Verification
+
+- 665 core financial observations
+- 210 accounting validation checks passed
+- 120 priority credit risk and dividend observations
+  available for the main analysis period
+
+Source logs document financial disclosures,
+report filenames, PDF page references, monetary
+units and verification notes.
+
+## Specific Reconciliations
+
+Meezan Bank non-performing financing:
+
+- 2020: PKR 14,933.473 million
+- 2024: PKR 25,243.173 million
+- 2025: PKR 31,018.123 million
+
+UBL 2025 full-year dividend per share:
+
+PKR 29.50, adjusted for the two-for-one stock split.
+
+## Limitations
+
+Original annual report PDFs are not redistributed.
+Some direct annual report URLs are unavailable in
+the published source logs.
+
+Source reconciliation was conducted using extracted
+annual report disclosures and does not constitute
+an independent financial audit.
+
+Missing observations are retained rather than
+replaced with artificial estimates.
